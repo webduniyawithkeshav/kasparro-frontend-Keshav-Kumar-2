@@ -1,0 +1,121 @@
+{
+  "brandId": "kasparro",
+  "lastRun": "2025-01-10",
+  "modules": [
+    {
+      "id": "ai_visibility",
+      "name": "AI Visibility",
+      "score": 78,
+      "insights": [
+        "Strong presence in ChatGPT answers"
+      ],
+      "issues": [
+        {
+          "description": "Low citation consistency",
+          "severity": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "text": "Improve structured content",
+          "effort": "medium"
+        }
+      ]
+    },
+    {
+      "id": "trust_eeat",
+      "name": "Trust & Credibility",
+      "score": 64,
+      "insights": [
+        "Wiki citations are missing"
+      ],
+      "issues": [
+        {
+          "description": "Founder bios missing from KG",
+          "severity": "high"
+        }
+      ],
+      "recommendations": []
+    },
+    {
+      "id": "keyword_coverage",
+      "name": "Non-Branded Keywords",
+      "score": 42,
+      "insights": [
+        "Low visibility for category terms"
+      ],
+      "issues": [],
+      "recommendations": []
+    },
+    {
+      "id": "sentiment_analysis",
+      "name": "Sentiment Analysis",
+      "score": 88,
+      "insights": [
+        "Generally positive brand sentiment"
+      ],
+      "issues": [
+        {
+          "description": "Negative sentiment in pricing discussions",
+          "severity": "medium"
+        }
+      ],
+      "recommendations": [
+        {
+          "text": "Address pricing transparency",
+          "effort": "low"
+        }
+      ]
+    },
+    {
+      "id": "citation_accuracy",
+      "name": "Citation Accuracy",
+      "score": 92,
+      "insights": [
+        "High accuracy on core product specs"
+      ],
+      "issues": [],
+      "recommendations": []
+    },
+    {
+      "id": "competitor_comparison",
+      "name": "Competitor Comparison",
+      "score": 55,
+      "insights": [
+        "Losing share of voice to main competitor"
+      ],
+      "issues": [
+        {
+          "description": "Competitor mentioned more frequently in top queries",
+          "severity": "high"
+        }
+      ],
+      "recommendations": [
+        {
+          "text": "Increase entity density in comparison articles",
+          "effort": "high"
+        }
+      ]
+    },
+    {
+      "id": "response_structure",
+      "name": "Response Structure",
+      "score": 71,
+      "insights": [
+        "Good formatting in list-type answers"
+      ],
+      "issues": [
+        {
+          "description": "Tables often malformed in output",
+          "severity": "low"
+        }
+      ],
+      "recommendations": [
+        {
+          "text": "Optimize table data for ingestion",
+          "effort": "medium"
+        }
+      ]
+    }
+  ]
+}
