@@ -9,17 +9,20 @@ type SnapshotCardProps = {
 
 export default function SnapshotCard({ label, value, trend, trendUp }: SnapshotCardProps) {
   return (
-    <div className="flex flex-col p-6 bg-white dark:bg-gray-900 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-md transition-shadow duration-200">
-      <h3 className="text-xs font-medium text-gray-400 dark:text-gray-500 uppercase tracking-widest leading-none mb-4">
+    <div className="group flex flex-col p-6 bg-white dark:bg-gray-900 rounded-xl border border-gray-100 dark:border-gray-800 shadow-sm hover:shadow-lg transition-all duration-300 hover:border-gray-200 dark:hover:border-gray-700">
+      <h3 className="text-[11px] font-bold text-gray-400 dark:text-gray-500 uppercase tracking-widest mb-4 group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
         {label}
       </h3>
       <div className="flex items-end justify-between">
-        <div className="text-3xl font-bold text-gray-900 dark:text-white tracking-tight">
+        <div className="text-4xl font-extrabold text-gray-900 dark:text-white tracking-tight leading-none">
           {value}
         </div>
         {trend && (
-          <div className={`text-[11px] font-medium px-2 py-0.5 rounded-full border ${trendUp ? 'bg-green-50 border-green-100 text-green-600 dark:bg-green-900/10 dark:border-green-800/50 dark:text-green-400' : 'bg-red-50 border-red-100 text-red-600 dark:bg-red-900/10 dark:border-red-800/50 dark:text-red-400'}`}>
-            {trend}
+          <div className={`flex items-center gap-1 text-xs font-semibold px-2.5 py-1 rounded-full ${trendUp
+              ? 'bg-green-50 text-green-700 dark:bg-green-900/20 dark:text-green-400'
+              : 'bg-red-50 text-red-700 dark:bg-red-900/20 dark:text-red-400'
+            }`}>
+            {trendUp ? '↑' : '↓'} {trend}
           </div>
         )}
       </div>
