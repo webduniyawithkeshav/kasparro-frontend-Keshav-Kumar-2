@@ -85,6 +85,8 @@ Ready to see how the AI world sees you? Let's run this locally.
 - **`/src/components`**: Reusable UI blocks (Layouts, Cards, Charts).
 - **`/src/store`**: Global state logic (Zustand stores).
 - **`/src/data`**: Types and Mock data for independent development.
+- updates
+- Based on the feedback, I focused on improving API readiness, data clarity, and interaction polish without increasing scope or adding backend complexity. The goal was to make the system feel more extensible and     product-ready while keeping the assignment constraints intact
 
 ---
 *Built with ❤️ (and a lot of coffee) by Keshav Kumar.*
